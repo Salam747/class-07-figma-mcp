@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif; /* Placeholder font */
+    box-sizing: border-box;
+    min-height: 100vh; /* Ensure body takes full viewport height */
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 20px 50px;
+    background-color: #fff; /* Assuming white header background */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.learn-more {
+    background-color: #558B2F; /* Inferred green from screenshot */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+main {
+    flex-grow: 1; /* Allow main content to take remaining space */
+    display: flex;
+    flex-direction: column; /* Stack children vertically */
+    justify-content: flex-start; /* Align content to the start of the main axis */
+    align-items: center; /* Center horizontally */
+    text-align: center;
+    background-color: #ececec; /* From previous tool output */
+    padding: 50px;
+    padding-bottom: 500px; /* Added significant padding to make the page "longer" */
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px; /* Add some space from the header */
+}
+
+.hero-section h1 {
+    font-family: 'Georgia', serif; /* Using Georgia, similar to screenshot */
+    font-size: 80px; /* Large, bold text */
+    margin-bottom: 50px; /* Space between heading and tablet */
+    line-height: 1.1;
+    max-w: 800px; /* Limit width of the heading */
+}
+
+.tablet-display {
+    width: 80%; /* Adjust as needed */
+    max-width: 1000px; /* Max width for the tablet display */
+    margin: 0 auto;
+}
+
+.tablet-display img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    border-radius: 10px; /* Rounded corners for the tablet */
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
